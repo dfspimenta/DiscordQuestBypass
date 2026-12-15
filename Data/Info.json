@@ -11,9 +11,19 @@
       "executable": "CUAGame.exe"
     },
     {
+      "name": "ARK: Survival Ascended",
+      "path": "ARK Survival Ascended\\ShooterGame\\Binaries\\Win64",
+      "executable": "ArkAscended.exe"
+    },
+    {
       "name": "Arknights Endfield",
       "path": "Arknights Endfield\\EndField Game",
       "executable": "Endfield.exe"
+    },
+    {
+      "name": "Dead Rising Deluxe Remaster",
+      "path": "DEAD RISING DELUXE REMASTER",
+      "executable": "DRDR.exe"
     },
     {
       "name": "delta force",
@@ -24,6 +34,11 @@
       "name": "Delta Force",
       "path": "Delta Force\\Game\\DeltaForce\\Binaries\\Win64",
       "executable": "DeltaForceClient-Win64-Shipping.exe"
+    },
+    {
+      "name": "Dragon's Dogma: Dark Arisen",
+      "path": "DDDA",
+      "executable": "DDDA.exe"
     },
     {
       "name": "Dragons Dogma 2",
@@ -81,6 +96,16 @@
       "executable": "SNAP.exe"
     },
     {
+      "name": "Monster Hunter Stories 3: Twisted Reflection",
+      "path": "MONSTER_HUNTER_STORIES_3_TWISTED_REFLECTION",
+      "executable": "MONSTER_HUNTER_STORIES_3_TWISTED_REFLECTION.exe"
+    },
+    {
+      "name": "Monster Hunter: World",
+      "path": "Monster Hunter World",
+      "executable": "MonsterHunterWorld.exe"
+    },
+    {
       "name": "Neverness To Everness",
       "path": "NET\\Neverness To Everness\\Client\\WindowsNoEditor\\HT\\Binaries\\Win64",
       "executable": "HTGame.exe"
@@ -111,6 +136,21 @@
       "executable": "PathOfExile_x64Steam.exe"
     },
     {
+      "name": "Phoenix Wright: Ace Attorney Trilogy",
+      "path": "Phoenix Wright Ace Attorney Trilogy",
+      "executable": "PWAAT.exe"
+    },
+    {
+      "name": "PRAGMATA",
+      "path": "PRAGMATA",
+      "executable": "PRAGMATA.exe"
+    },
+    {
+      "name": "Resident Evil Requiem",
+      "path": "RESIDENT EVIL requiem BIOHAZARD requiem",
+      "executable": "re9.exe"
+    },
+    {
       "name": "Roblox",
       "path": "Roblox\\Versions\\version-9377ee10133e4be3",
       "executable": "RobloxPlayerBeta.exe"
@@ -124,6 +164,11 @@
       "name": "RuneScape",
       "path": "RuneScape\\bin\\win64",
       "executable": "RuneScape.exe"
+    },
+    {
+      "name": "Silver Palace",
+      "path": "Silver Palace",
+      "executable": "SilverPalaceClient.exe"
     },
     {
       "name": "Skate",
