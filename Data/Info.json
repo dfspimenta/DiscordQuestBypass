@@ -26,13 +26,8 @@
       "executable": "DRDR.exe"
     },
     {
-      "name": "delta force",
+      "name": "Delta force",
       "path": "Delta Force\\Win64",
-      "executable": "DeltaForceClient-Win64-Shipping.exe"
-    },
-    {
-      "name": "Delta Force",
-      "path": "Delta Force\\Game\\DeltaForce\\Binaries\\Win64",
       "executable": "DeltaForceClient-Win64-Shipping.exe"
     },
     {
@@ -64,6 +59,10 @@
       "name": "Escape the backrooms",
       "path": "EscapeTheBackrooms\\EscapeTheBackrooms\\Binaries\\Win64",
       "executable": "Backrooms-Win64-Shipping.exe"
+    },
+    {
+      "name": "EXODUS Demo",
+      "executable_path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\EXODUS Demo\\Exodus.exe"
     },
     {
       "name": "FC26",
@@ -167,7 +166,7 @@
     },
     {
       "name": "Silver Palace",
-      "path": "SilverPalaceGamesGlobal\\Silver Palace",
+      "path": "C:\\SilverPalaceGamesGlobal\\Silver Palace",
       "executable": "SilverPalaceClient.exe"
     },
     {

@@ -51,6 +51,47 @@ def update_library():
             print(f"[-] Failed to download {filename}: {e}")
     input("\nPress Enter to return to menu...")
 
+def launch_silver_palace(selected):
+    """Launches the Silver Palace client from its configured install directory."""
+    game_folder = Path(selected.get("path", r"C:\SilverPalaceGamesGlobal\Silver Palace"))
+    if not game_folder.is_absolute():
+        game_folder = Path(r"C:\SilverPalaceGamesGlobal\Silver Palace")
+    client_path = game_folder / selected.get("executable", "SilverPalaceClient.exe")
+    if not client_path.is_file():
+        print(f"[-] Silver Palace client not found: {client_path}")
+        input("\nPress Enter to return to menu...")
+        return
+
+    try:
+        subprocess.Popen(
+            [str(client_path)],
+            cwd=str(client_path.parent),
+            creationflags=getattr(subprocess, "CREATE_NEW_CONSOLE", 0),
+        )
+        print("[+] Silver Palace started.")
+    except Exception as error:
+        print(f"[-] Failed to launch Silver Palace: {error}")
+    input("\nPress Enter to return to menu...")
+
+def launch_configured_executable(selected):
+    """Launches a real game executable stored in Info.json."""
+    executable_path = Path(selected["executable_path"])
+    if not executable_path.is_file():
+        print(f"[-] {selected['name']} executable not found: {executable_path}")
+        input("\nPress Enter to return to menu...")
+        return
+
+    try:
+        subprocess.Popen(
+            [str(executable_path)],
+            cwd=str(executable_path.parent),
+            creationflags=getattr(subprocess, "CREATE_NEW_CONSOLE", 0),
+        )
+        print(f"[+] {selected['name']} started.")
+    except Exception as error:
+        print(f"[-] Failed to launch {selected['name']}: {error}")
+    input("\nPress Enter to return to menu...")
+
 def select_game():
     """Parses Info.json and manages game-specific folders/exes"""
     info_path = BASE_DIR / "Info.json"
@@ -84,6 +125,13 @@ def select_game():
         return
 
     selected = game_list[int(choice) - 1]
+
+    if selected.get("name", "").casefold() == "silver palace":
+        launch_silver_palace(selected)
+        return
+    if selected.get("executable_path"):
+        launch_configured_executable(selected)
+        return
     
     # Define the deep path for the game within the Data folder
     game_folder = DATA_DIR / selected['path']
