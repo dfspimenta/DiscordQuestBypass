@@ -16,9 +16,8 @@
       "executable": "ArkAscended.exe"
     },
     {
-      "name": "Arknights Endfield",
-      "path": "Arknights Endfield\\EndField Game",
-      "executable": "Endfield.exe"
+      "name": "Arknights: Endfield",
+      "executable_path": "C:\\GRYPHLINK\\games\\EndField Game\\Endfield.exe"
     },
     {
       "name": "Dead Rising Deluxe Remaster",
@@ -76,8 +75,7 @@
     },
     {
       "name": "Genshin Impact",
-      "path": "Genshin Impact\\Genshin Impact Game",
-      "executable": "GenshinImpact.exe"
+      "executable_path": "C:\\Program Files\\Genshin Impact\\Genshin Impact Game\\GenshinImpact.exe"
     },
     {
       "name": "Helldivers 2",
